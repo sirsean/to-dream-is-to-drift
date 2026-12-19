@@ -1,0 +1,4 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';
+const base=process.env.DRIFT_API_URL||'http://127.0.0.1:8807';const snapshot=JSON.parse(fs.readFileSync('.local/ownership.json','utf8'));const wallet=snapshot.owners['42'];
+for(const owner of [wallet,'vitalik.eth']){const response=await fetch(base+'/api/ownership?owner='+encodeURIComponent(owner));const result=await response.json();assert.equal(response.status,200,JSON.stringify(result));assert.equal(result.complete,true);if(owner===wallet){const expected=Object.entries(snapshot.owners).filter(([,address])=>address.toLowerCase()===wallet.toLowerCase()).map(([id])=>Number(id));assert.deepEqual(result.tokenIds,expected);}console.log('PASS owner lookup',owner===wallet?'verified wallet':'ENS name',result.tokenIds.length,'Drifters');}
+const invalid=await fetch(base+'/api/ownership?owner=0x123');assert.equal(invalid.status,400);console.log('PASS invalid wallet response');

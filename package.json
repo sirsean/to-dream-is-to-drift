@@ -1,0 +1,45 @@
+{
+  "name": "to-dream-is-to-drift",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc -b && vite build",
+    "preview": "node scripts/serve-preview.mjs",
+    "import": "node scripts/import-assets.mjs",
+    "check:assets": "node scripts/check-assets.mjs",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "test:browser": "node tests/browser.mjs",
+    "worker:dev": "wrangler dev --port 8807",
+    "deploy": "npm run build && wrangler deploy",
+    "upload:media": "node scripts/upload-media.mjs",
+    "check": "tsc -b && tsc -p worker/tsconfig.json && node scripts/check-assets.mjs"
+  },
+  "dependencies": {
+    "@fontsource/barlow": "5.3.0",
+    "@fontsource/barlow-condensed": "5.3.0",
+    "@fontsource/ibm-plex-mono": "5.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.180.0",
+    "viem": "2.57.11"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261024.1",
+    "@types/node": "26.6.5",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.180.0",
+    "@vitejs/plugin-react": "6.1.2",
+    "aws4fetch": "1.0.20",
+    "playwright": "1.56.1",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vite": "8.3.5",
+    "wrangler": "4.152.0"
+  },
+  "overrides": {
+    "undici": "^7.30.1"
+  }
+}

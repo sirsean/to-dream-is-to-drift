@@ -1,0 +1,2840 @@
+{
+  "schemaVersion": 1,
+  "revision": "source-geometry-2026-10",
+  "items": [
+    {
+      "id": "tools-weapons/ball-claw",
+      "model": "ball-claw/lod0.glb",
+      "master": "ball-claw/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\ball-claw\\ball-claw-refined-v3.blend",
+      "sourceMasterSha256": "ba625f0f7007276c8defeb5db751051cdbdc07ce3fc629a8191fc4d7d2581d03",
+      "sourceModel": "/media/474753386a240c0a6e87669b.glb",
+      "sha256": "d538730b666ad4f4b0c023659f63fd26302805f5950bf5547e7ec3d64f662caa",
+      "bytes": 661264,
+      "triangles": 10102,
+      "materials": 5,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 15 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.9679999947547913,
+        0.9095458984375
+      ],
+      "gripAnchor": [
+        0.858,
+        -0.003,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "ball-claw/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "ball-claw/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "ball-claw/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "ball-claw/three-quarter.webp"
+        }
+      ],
+      "thumb": "ball-claw/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/bolt-harp",
+      "model": "bolt-harp/lod0.glb",
+      "master": "bolt-harp/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\bolt-harp\\bolt-harp-refined-v3.blend",
+      "sourceMasterSha256": "15b38fb3c1b299138bd1ee53451f803bce59dc027cca61d346f47d0bc896a381",
+      "sourceModel": "/media/ac57573cbc466844e1da6ace.glb",
+      "sha256": "08195184409f452f4b8d08505a9e88c731390dff9144ea1e1c717ef31829eaf2",
+      "bytes": 405376,
+      "triangles": 6444,
+      "materials": 5,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 6 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.9399999976158142,
+        0.7474167346954346
+      ],
+      "gripAnchor": [
+        0.72,
+        -0.055,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "bolt-harp/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "bolt-harp/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "bolt-harp/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "bolt-harp/three-quarter.webp"
+        }
+      ],
+      "thumb": "bolt-harp/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/candlestick",
+      "model": "candlestick/lod0.glb",
+      "master": "candlestick/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\candlestick\\candlestick-refined-v3.blend",
+      "sourceMasterSha256": "35d64b1e099aafc3d3a2fe1dad047d5a4487c198f2024d9b170fcd1213cc1152",
+      "sourceModel": "/media/71e48bb79a8b67b826377ba4.glb",
+      "sha256": "c9cb48812eff66358c28a39e891cd0b1cce64220922908bcad6deee6ed053f99",
+      "bytes": 389760,
+      "triangles": 6906,
+      "materials": 6,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 13 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.7005000114440918,
+        0.6146851778030396
+      ],
+      "gripAnchor": [
+        0.205,
+        -0.24,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "candlestick/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "candlestick/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "candlestick/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "candlestick/three-quarter.webp"
+        }
+      ],
+      "thumb": "candlestick/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/chainflicker",
+      "model": "chainflicker/lod0.glb",
+      "master": "chainflicker/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\chainflicker\\chainflicker-refined-v3.blend",
+      "sourceMasterSha256": "16c78de170d69a690002f708fa092620481b7c9d18999d6a09e9aa4093952538",
+      "sourceModel": "/media/45cd1c0d995f4e29bbfb4b1d.glb",
+      "sha256": "eefae5ed5cef983c31013687b3294a67e61b096830fee23100f9f2a7c6feb8f8",
+      "bytes": 898660,
+      "triangles": 12968,
+      "materials": 5,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 5 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.9389999508857727,
+        0.7119999527931213
+      ],
+      "gripAnchor": [
+        0.465,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "chainflicker/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "chainflicker/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "chainflicker/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "chainflicker/three-quarter.webp"
+        }
+      ],
+      "thumb": "chainflicker/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/cove-carver",
+      "model": "cove-carver/lod0.glb",
+      "master": "cove-carver/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\cove-carver\\cove-carver-refined-v3.blend",
+      "sourceMasterSha256": "1bfdf24e310df22cbf5c8ee4eceb7454821e6e14078c9b42412a272e5c263cd8",
+      "sourceModel": "/media/9771e4fad5c7927c2523b1c5.glb",
+      "sha256": "47652ea421176426e8014d914b9d128c18c1a72b9fef6f1e6e3b5b82349ba4f2",
+      "bytes": 586424,
+      "triangles": 8424,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 5 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.7975000143051147,
+        0.4286263585090637
+      ],
+      "gripAnchor": [
+        0.3,
+        -0.17,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "cove-carver/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "cove-carver/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "cove-carver/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "cove-carver/three-quarter.webp"
+        }
+      ],
+      "thumb": "cove-carver/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/crab",
+      "model": "crab/lod0.glb",
+      "master": "crab/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\crab\\crab-refined-v3.blend",
+      "sourceMasterSha256": "8697c46dcfe29bec28bc8970dc9d8abea0759f83c1e20950a6f44942807823ff",
+      "sourceModel": "/media/7d7cb5688a77f466c6bf68fa.glb",
+      "sha256": "58e8f6af11d25bfd459747f46dbec913de049ab06031cf9067cd64ea1cc5970f",
+      "bytes": 347284,
+      "triangles": 6892,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 6 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.8949999809265137,
+        0.8160001039505005
+      ],
+      "gripAnchor": [
+        0.79,
+        -0.095,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "crab/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "crab/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "crab/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "crab/three-quarter.webp"
+        }
+      ],
+      "thumb": "crab/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/cream-steamer",
+      "model": "cream-steamer/lod0.glb",
+      "master": "cream-steamer/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\cream-steamer\\cream-steamer-refined-v3.blend",
+      "sourceMasterSha256": "b45897829251b2954682d540bb2049571398817ef5efbc37258535be2298e120",
+      "sourceModel": "/media/a8bb52122822b9ca415e6bb8.glb",
+      "sha256": "0cb3e52c1e7311a2ac2846375a64d5558eac8a3f55d07d519f9826adaffc6608",
+      "bytes": 551900,
+      "triangles": 10686,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 34 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.9300000071525574,
+        0.8256283402442932
+      ],
+      "gripAnchor": [
+        0.63,
+        -0.095,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "cream-steamer/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "cream-steamer/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "cream-steamer/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "cream-steamer/three-quarter.webp"
+        }
+      ],
+      "thumb": "cream-steamer/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/death-beam",
+      "model": "death-beam/lod0.glb",
+      "master": "death-beam/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\death-beam\\death-beam-refined-v3.blend",
+      "sourceMasterSha256": "fd985e0bb8e53ca10ec3d638159d249cd5af2227024d992360517c8a6678cf90",
+      "sourceModel": "/media/1205486583764ddb724e6ab6.glb",
+      "sha256": "a3cc0fe5eea0d185792e834af44bcc3d9f7be4bfe44e5f83c9da102b56a45086",
+      "bytes": 492972,
+      "triangles": 9740,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 21 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.9300000071525574,
+        0.7899999022483826
+      ],
+      "gripAnchor": [
+        0.57,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "death-beam/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "death-beam/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "death-beam/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "death-beam/three-quarter.webp"
+        }
+      ],
+      "thumb": "death-beam/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/everdull-snippies",
+      "model": "everdull-snippies/lod0.glb",
+      "master": "everdull-snippies/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\everdull-snippies\\everdull-snippies-refined-v3.blend",
+      "sourceMasterSha256": "653259c93c5d4297cff63465274f8156a3dfb572fa011607b1293e6451742553",
+      "sourceModel": "/media/4560ebbae79816a2274f22f4.glb",
+      "sha256": "d74f63d9bd1634a7758a2c1d77d7dfdd41413c9f0eb6b9d284f0cf53f28436d0",
+      "bytes": 223748,
+      "triangles": 4288,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 5 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.6797259449958801,
+        0.597000002861023
+      ],
+      "gripAnchor": [
+        0.578,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "everdull-snippies/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "everdull-snippies/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "everdull-snippies/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "everdull-snippies/three-quarter.webp"
+        }
+      ],
+      "thumb": "everdull-snippies/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/faulks-icepick",
+      "model": "faulks-icepick/lod0.glb",
+      "master": "faulks-icepick/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\faulks-icepick\\faulks-icepick-refined-v3.blend",
+      "sourceMasterSha256": "95424e07f3c7b724cdddecd037acc3e4bd8d961710429f544660716e6b2bd73e",
+      "sourceModel": "/media/3868b5fb7f9aa04a085900cc.glb",
+      "sha256": "78570500f396bef00588b958995141e58f6845654d609f8d9888a2dbcc921c06",
+      "bytes": 431104,
+      "triangles": 6560,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 7 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -1.1174999475479126,
+        0.8949999809265137
+      ],
+      "gripAnchor": [
+        0.32,
+        -0.16,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "faulks-icepick/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "faulks-icepick/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "faulks-icepick/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "faulks-icepick/three-quarter.webp"
+        }
+      ],
+      "thumb": "faulks-icepick/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/flocker",
+      "model": "flocker/lod0.glb",
+      "master": "flocker/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\flocker\\flocker-refined-v3.blend",
+      "sourceMasterSha256": "d05c6378dcf5382c26322b9d635d769dcb2e788d5882428fefd362ed10d3b0e7",
+      "sourceModel": "/media/711c2a8aa5469a8f58e9f7c1.glb",
+      "sha256": "155b600c58ead66bdd7a0fdf4eafa17b8caf73518c6335db3b0aca1d2d835aac",
+      "bytes": 557084,
+      "triangles": 12980,
+      "materials": 5,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 1 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.8176130056381226,
+        0.8588476777076721
+      ],
+      "gripAnchor": [
+        0.49,
+        -0.012,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "flocker/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "flocker/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "flocker/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "flocker/three-quarter.webp"
+        }
+      ],
+      "thumb": "flocker/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/heavy-spigot",
+      "model": "heavy-spigot/lod0.glb",
+      "master": "heavy-spigot/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\heavy-spigot\\heavy-spigot-refined-v3.blend",
+      "sourceMasterSha256": "a02df7cd7053664057d619078b20b5d5908a2ef0eae95a378074e9e8e641fa74",
+      "sourceModel": "/media/07b699db918a27c6f0ee1fe8.glb",
+      "sha256": "8670c9c6a4d0b36ff93ec6c944f02376872fb900e8cb2bb56431a01205bceee8",
+      "bytes": 441432,
+      "triangles": 7544,
+      "materials": 5,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 3 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.7900000214576721,
+        0.8050000071525574
+      ],
+      "gripAnchor": [
+        0.55,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "heavy-spigot/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "heavy-spigot/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "heavy-spigot/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "heavy-spigot/three-quarter.webp"
+        }
+      ],
+      "thumb": "heavy-spigot/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/hole-puncher",
+      "model": "hole-puncher/lod0.glb",
+      "master": "hole-puncher/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\hole-puncher\\hole-puncher-refined-v3.blend",
+      "sourceMasterSha256": "dcb06e9b9b02c6eae1a8d0f8e474451a9e7aa1daf917beb87c57d1a40ba0fa88",
+      "sourceModel": "/media/442c2a935d93a1c5fc1fa97d.glb",
+      "sha256": "2d39cef20f727dc2928ed9f772c35fbd38c62ab0c7a0f829609135d3b8063e4d",
+      "bytes": 264772,
+      "triangles": 5016,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 3 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.5859999656677246,
+        0.38999998569488525
+      ],
+      "gripAnchor": [
+        0.247,
+        -0.225,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "hole-puncher/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "hole-puncher/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "hole-puncher/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "hole-puncher/three-quarter.webp"
+        }
+      ],
+      "thumb": "hole-puncher/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/hull-breacher-variant",
+      "model": "hull-breacher-variant/lod0.glb",
+      "master": "hull-breacher-variant/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\hull-breacher-variant\\hull-breacher-variant-refined-v3.blend",
+      "sourceMasterSha256": "7c7c820201662740e2ff68201d29c12c5eb662e53b9905a63f213dafdce1ac9f",
+      "sourceModel": "/media/d451114a15f2b78cd8b517ce.glb",
+      "sha256": "b7de5ceecbeb61568d64f510fca592a6bdc9e302246105efb95b2c522038b468",
+      "bytes": 198988,
+      "triangles": 4332,
+      "materials": 5,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 0 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.8130000233650208,
+        0.8799999952316284
+      ],
+      "gripAnchor": [
+        0.58,
+        0.012,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "hull-breacher-variant/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "hull-breacher-variant/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "hull-breacher-variant/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "hull-breacher-variant/three-quarter.webp"
+        }
+      ],
+      "thumb": "hull-breacher-variant/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/hull-breacher",
+      "model": "hull-breacher/lod0.glb",
+      "master": "hull-breacher/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\hull-breacher\\hull-breacher-refined-v3.blend",
+      "sourceMasterSha256": "374fdec580509e2db1e015ed983b30ffddcf4d2cf75b80a853773fc84c9376bf",
+      "sourceModel": "/media/d1ee6d2f09d5a1148a7e9da4.glb",
+      "sha256": "42824ba700efbac26aea41255f5010c16fa031ad1fe4cab7d6c197e73aba353e",
+      "bytes": 380388,
+      "triangles": 6200,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 5 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.8299999833106995,
+        0.9599999785423279
+      ],
+      "gripAnchor": [
+        0.625,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "hull-breacher/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "hull-breacher/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "hull-breacher/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "hull-breacher/three-quarter.webp"
+        }
+      ],
+      "thumb": "hull-breacher/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/hull-hooker",
+      "model": "hull-hooker/lod0.glb",
+      "master": "hull-hooker/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\hull-hooker\\hull-hooker-refined-v3.blend",
+      "sourceMasterSha256": "a0ea5fa26cdb8e3fa14875aeab5de259d6339a8a22a1642334373a59d6693daa",
+      "sourceModel": "/media/e05e9b28ba43d04dc6c610aa.glb",
+      "sha256": "4d88e63cf321e213423670442e625964ecdc50edc93d6e16df8846060d85c42c",
+      "bytes": 268604,
+      "triangles": 5128,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 8 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.7824999690055847,
+        0.6100000143051147
+      ],
+      "gripAnchor": [
+        0.57,
+        -0.18,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "hull-hooker/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "hull-hooker/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "hull-hooker/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "hull-hooker/three-quarter.webp"
+        }
+      ],
+      "thumb": "hull-hooker/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/kickback-bombshot",
+      "model": "kickback-bombshot/lod0.glb",
+      "master": "kickback-bombshot/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\kickback-bombshot\\kickback-bombshot-refined-v3.blend",
+      "sourceMasterSha256": "beeef3168af6d50d29cc0bc1d8cd8e79c8825cd20d9d57725a398d030a521540",
+      "sourceModel": "/media/3085a9cac5d82aba659ad146.glb",
+      "sha256": "86ae22123a226bd023a0cdc3a673f44f386f3730f61b926f35e2e10ec7aa9e27",
+      "bytes": 1025280,
+      "triangles": 17108,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 16 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.6144999861717224,
+        0.5974999666213989
+      ],
+      "gripAnchor": [
+        -0.38,
+        -0.1425,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "kickback-bombshot/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "kickback-bombshot/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "kickback-bombshot/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "kickback-bombshot/three-quarter.webp"
+        }
+      ],
+      "thumb": "kickback-bombshot/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/prongseat",
+      "model": "prongseat/lod0.glb",
+      "master": "prongseat/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\prongseat\\prongseat-refined-v3.blend",
+      "sourceMasterSha256": "ec70bb89804fe20bd4f49b17a974e42e3036eaee62d0f68ebb9fa0f2c41bfce5",
+      "sourceModel": "/media/72d931c38f944f86fdbc9fea.glb",
+      "sha256": "6e15df42bfa3a10c3c84410fd9b5d97f0bd46f7838395b55301bf91dacd2d16f",
+      "bytes": 403000,
+      "triangles": 10360,
+      "materials": 3,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 3 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.7679999470710754,
+        0.7009999752044678
+      ],
+      "gripAnchor": [
+        -0.55,
+        0.325,
+        -0.035
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "prongseat/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "prongseat/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "prongseat/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "prongseat/three-quarter.webp"
+        }
+      ],
+      "thumb": "prongseat/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/reef-sweeper",
+      "model": "reef-sweeper/lod0.glb",
+      "master": "reef-sweeper/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\reef-sweeper\\reef-sweeper-refined-v3.blend",
+      "sourceMasterSha256": "0ecf38d613fa206912de040832c4e1b95438dcf5160791173a12416ac867ef41",
+      "sourceModel": "/media/3595dd896d6b648a485b5581.glb",
+      "sha256": "f9563f206b8c9c48885132a7034cfa0252cc1454c42c366fce8bb8e7b0d7e205",
+      "bytes": 163216,
+      "triangles": 2740,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 2 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.6899293065071106,
+        0.5098240971565247
+      ],
+      "gripAnchor": [
+        0.375,
+        -0.025,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "reef-sweeper/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "reef-sweeper/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "reef-sweeper/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "reef-sweeper/three-quarter.webp"
+        }
+      ],
+      "thumb": "reef-sweeper/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/roulette",
+      "model": "roulette/lod0.glb",
+      "master": "roulette/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\roulette\\roulette-refined-v3.blend",
+      "sourceMasterSha256": "21f93631aad5c0a963dca04695ee4a11a84251e0bedd20288f2978d988584b57",
+      "sourceModel": "/media/56b2a4af534ed0fcdebfac6d.glb",
+      "sha256": "e2f683af1a8e03b286bfa45da707a2569a9ad53c1efd16b704c25076ef78cb3a",
+      "bytes": 271192,
+      "triangles": 4112,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 5 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.9549999833106995,
+        0.9228026866912842
+      ],
+      "gripAnchor": [
+        0.61,
+        0.03,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "roulette/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "roulette/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "roulette/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "roulette/three-quarter.webp"
+        }
+      ],
+      "thumb": "roulette/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/round-foot",
+      "model": "round-foot/lod0.glb",
+      "master": "round-foot/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\round-foot\\round-foot-refined-v3.blend",
+      "sourceMasterSha256": "54ea5d4bd8f4da15254308556a651471296e4a12daca6e89fdc8ba6f560b7ec6",
+      "sourceModel": "/media/c6174b2939e45e73b3bb80e9.glb",
+      "sha256": "aa19b5a03922f08db4b91f04033be38b98374f7c43aafb7762d2c8564643609d",
+      "bytes": 515696,
+      "triangles": 9174,
+      "materials": 5,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 0 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.765999972820282,
+        0.8418959975242615
+      ],
+      "gripAnchor": [
+        0.625,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "round-foot/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "round-foot/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "round-foot/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "round-foot/three-quarter.webp"
+        }
+      ],
+      "thumb": "round-foot/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/seam-ripper",
+      "model": "seam-ripper/lod0.glb",
+      "master": "seam-ripper/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\seam-ripper\\seam-ripper-refined-v3.blend",
+      "sourceMasterSha256": "9c700a5f1359ddf2dd2860e1b65cfa5d31c55b9e64da3b14b52b6fd7f655933f",
+      "sourceModel": "/media/fe24a35c8ec07ea40adad46e.glb",
+      "sha256": "57ecbd17a09d6f935f3162f8df08805d83a2ac1c90f53ea248aa6c51d9237a55",
+      "bytes": 444180,
+      "triangles": 8532,
+      "materials": 3,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 17 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.9203268885612488,
+        0.8985000252723694
+      ],
+      "gripAnchor": [
+        0.51,
+        0.225,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "seam-ripper/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "seam-ripper/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "seam-ripper/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "seam-ripper/three-quarter.webp"
+        }
+      ],
+      "thumb": "seam-ripper/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/soaker",
+      "model": "soaker/lod0.glb",
+      "master": "soaker/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\soaker\\soaker-refined-v3.blend",
+      "sourceMasterSha256": "1d6067e00c94715b4a91932fd60b38951ebbd7b114f4ee0361b8a5fa17404147",
+      "sourceModel": "/media/6425ee90c5b3bb1bcc8d8eee.glb",
+      "sha256": "1d80056a07084ab4f2948c4f6ad94f1b0beb6792f78536b73dc28fb68bdcbe7a",
+      "bytes": 342936,
+      "triangles": 6396,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 4 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.6469999551773071,
+        0.4491540491580963
+      ],
+      "gripAnchor": [
+        0.275,
+        -0.15,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "soaker/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "soaker/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "soaker/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "soaker/three-quarter.webp"
+        }
+      ],
+      "thumb": "soaker/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/soapy",
+      "model": "soapy/lod0.glb",
+      "master": "soapy/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\soapy\\soapy-refined-v3.blend",
+      "sourceMasterSha256": "14a7efab5768dd6148d39b7f4e39b992ec947349a29474aec8c883dcc57a0fc7",
+      "sourceModel": "/media/4d029a0b29721be871f2bf2f.glb",
+      "sha256": "41bf060f0489ec2986a13ac1cc2c2b11b56eca47c5050d79235faf5f93509090",
+      "bytes": 291192,
+      "triangles": 5704,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 10 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.9650000333786011,
+        0.9139667749404907
+      ],
+      "gripAnchor": [
+        0.39,
+        -0.08,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "soapy/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "soapy/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "soapy/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "soapy/three-quarter.webp"
+        }
+      ],
+      "thumb": "soapy/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/steady-hammer",
+      "model": "steady-hammer/lod0.glb",
+      "master": "steady-hammer/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\steady-hammer\\steady-hammer-refined-v3.blend",
+      "sourceMasterSha256": "c171ac6d33c9159a3288d25c233914ec4def9eb0bbf2b0b91051076f781cf346",
+      "sourceModel": "/media/6bd10915cb70aa9474eb8f3d.glb",
+      "sha256": "8edddec3dcf0074c073c655a4df79d9c7276e63faea5052589274c2beae36e9c",
+      "bytes": 256812,
+      "triangles": 4728,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 0 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.7549999952316284,
+        0.7994484305381775
+      ],
+      "gripAnchor": [
+        0.54,
+        0.012,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "steady-hammer/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "steady-hammer/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "steady-hammer/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "steady-hammer/three-quarter.webp"
+        }
+      ],
+      "thumb": "steady-hammer/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/straight-smile",
+      "model": "straight-smile/lod0.glb",
+      "master": "straight-smile/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\straight-smile\\straight-smile-refined-v3.blend",
+      "sourceMasterSha256": "eff55fb27cda62ca747548f2c56cff3967db413d50690e93d0e38c32d2579354",
+      "sourceModel": "/media/30e7608423089fefa14ece17.glb",
+      "sha256": "8b07763ce61adfd0e8a3a58817d830cde808e1050cd8d4c17eb67b6332aced82",
+      "bytes": 1028692,
+      "triangles": 16588,
+      "materials": 5,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 14 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "y",
+      "longitudinalBounds": [
+        0.003999999724328518,
+        1.226689338684082
+      ],
+      "gripAnchor": [
+        0,
+        0.175,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "straight-smile/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "straight-smile/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "straight-smile/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "straight-smile/three-quarter.webp"
+        }
+      ],
+      "thumb": "straight-smile/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/the-fat-koltso",
+      "model": "the-fat-koltso/lod0.glb",
+      "master": "the-fat-koltso/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\the-fat-koltso\\the-fat-koltso-refined-v3.blend",
+      "sourceMasterSha256": "02d33312b8c47e05791f3fc4abb027602d6bc7c6ab09c62b45cf3af2ffb88f16",
+      "sourceModel": "/media/32885b285cd6e39f95692f44.glb",
+      "sha256": "eeafa979a1f929038776aa876c12f54466a9439c9a9562cdaf119a52a2ffbe81",
+      "bytes": 359612,
+      "triangles": 5628,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 10 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.8250000476837158,
+        0.8689999580383301
+      ],
+      "gripAnchor": [
+        0.615,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "the-fat-koltso/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "the-fat-koltso/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "the-fat-koltso/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "the-fat-koltso/three-quarter.webp"
+        }
+      ],
+      "thumb": "the-fat-koltso/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/the-koltso",
+      "model": "the-koltso/lod0.glb",
+      "master": "the-koltso/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\the-koltso\\the-koltso-refined-v3.blend",
+      "sourceMasterSha256": "f5a982ebd3e6d6056ab77795bee77e964e927a6d822c6d35059aa9eea1fbe034",
+      "sourceModel": "/media/1984cae2ef8bd49da87d5c4b.glb",
+      "sha256": "f146e5e37c99cfe52a7b445fc62a5d466b91ad070a96787f5e1fb0d9b01366d2",
+      "bytes": 227952,
+      "triangles": 4224,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 4 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.8899999856948853,
+        0.7749999761581421
+      ],
+      "gripAnchor": [
+        0.47,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "the-koltso/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "the-koltso/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "the-koltso/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "the-koltso/three-quarter.webp"
+        }
+      ],
+      "thumb": "the-koltso/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/the-nozzle",
+      "model": "the-nozzle/lod0.glb",
+      "master": "the-nozzle/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\the-nozzle\\the-nozzle-refined-v3.blend",
+      "sourceMasterSha256": "b15faaf6061d35226bbde94022ab193e50da44f309bb15088d7c4ceed5c2006e",
+      "sourceModel": "/media/9036b3c10b08f508dcf871a3.glb",
+      "sha256": "54a9434df1adcf922ce16689c13a4c86a36a782b767fd28d52ac18a24e1016c0",
+      "bytes": 428792,
+      "triangles": 8760,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 18 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.7750000357627869,
+        0.4313947558403015
+      ],
+      "gripAnchor": [
+        0.08,
+        0.045,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "the-nozzle/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "the-nozzle/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "the-nozzle/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "the-nozzle/three-quarter.webp"
+        }
+      ],
+      "thumb": "the-nozzle/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/the-shriek",
+      "model": "the-shriek/lod0.glb",
+      "master": "the-shriek/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\the-shriek\\the-shriek-refined-v3.blend",
+      "sourceMasterSha256": "99c8a5c0de10cf0a053dbd4daf7c8bdbae719af16d67b2edc2e008966d9c8a3a",
+      "sourceModel": "/media/4da2689a2ba00ef95231bb16.glb",
+      "sha256": "0a7cc915dcd5b3b12ce445279b6db5ece1204c05e176154e756a63749e01a024",
+      "bytes": 174436,
+      "triangles": 2880,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 1 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.9399999976158142,
+        0.8190790414810181
+      ],
+      "gripAnchor": [
+        0.59,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "the-shriek/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "the-shriek/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "the-shriek/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "the-shriek/three-quarter.webp"
+        }
+      ],
+      "thumb": "the-shriek/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/the-slipper",
+      "model": "the-slipper/lod0.glb",
+      "master": "the-slipper/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\the-slipper\\the-slipper-refined-v3.blend",
+      "sourceMasterSha256": "77e4d51a8fb0422cd4c1defb1861c4e692a4901904ff7dfd6bb5ec0c3971688e",
+      "sourceModel": "/media/db5b45b11927f47a5db77bd3.glb",
+      "sha256": "da7100ab6e74969446d45da96d0af7408503958d89ec6f330f4d287aa99791e5",
+      "bytes": 242392,
+      "triangles": 3944,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 2 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.8600000143051147,
+        0.60999995470047
+      ],
+      "gripAnchor": [
+        0.41,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "the-slipper/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "the-slipper/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "the-slipper/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "the-slipper/three-quarter.webp"
+        }
+      ],
+      "thumb": "the-slipper/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/the-spunker",
+      "model": "the-spunker/lod0.glb",
+      "master": "the-spunker/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\the-spunker\\the-spunker-refined-v3.blend",
+      "sourceMasterSha256": "c029bdf53ff2584584e95ef75dc154f9939daa2cd1f8ac15132478fe02411573",
+      "sourceModel": "/media/6f8afe5e85774df569220584.glb",
+      "sha256": "9456c120b2f2110c6d8c2b216fc351098d977885670ca294766a0aab52160500",
+      "bytes": 357048,
+      "triangles": 7820,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 10 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.8495000004768372,
+        0.9459999799728394
+      ],
+      "gripAnchor": [
+        0.63,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "the-spunker/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "the-spunker/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "the-spunker/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "the-spunker/three-quarter.webp"
+        }
+      ],
+      "thumb": "the-spunker/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/thruster",
+      "model": "thruster/lod0.glb",
+      "master": "thruster/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\thruster\\thruster-refined-v3.blend",
+      "sourceMasterSha256": "9978ade8bbaa70eee3d4705feac0a4f034ffbb78d92bcdea19fd229ee054a7b8",
+      "sourceModel": "/media/8902c5b08734217a402ce5ab.glb",
+      "sha256": "f60667c3f24ea726b1425f491669d46fabfca3ce34b223c80984174db8f5139d",
+      "bytes": 345868,
+      "triangles": 6778,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 4 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.8224999904632568,
+        0.8249818086624146
+      ],
+      "gripAnchor": [
+        0.56,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "thruster/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "thruster/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "thruster/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "thruster/three-quarter.webp"
+        }
+      ],
+      "thumb": "thruster/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/trunker",
+      "model": "trunker/lod0.glb",
+      "master": "trunker/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\trunker\\trunker-refined-v3.blend",
+      "sourceMasterSha256": "2ef6c4ece0964afd415c3a5fca611ae87978fc889d66a307d764ec5728280223",
+      "sourceModel": "/media/51d120898ca72de60ff43b5e.glb",
+      "sha256": "08c2a826009bf685e5f657d2ee837456c8bb19cfa82a078e978a4fed82fec05f",
+      "bytes": 198128,
+      "triangles": 2976,
+      "materials": 5,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 6 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.800000011920929,
+        0.6192563772201538
+      ],
+      "gripAnchor": [
+        0.415,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "trunker/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "trunker/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "trunker/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "trunker/three-quarter.webp"
+        }
+      ],
+      "thumb": "trunker/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/wedge",
+      "model": "wedge/lod0.glb",
+      "master": "wedge/model.blend",
+      "sourceMaster": "assets\\tools-weapons\\wedge\\wedge-refined-v3.blend",
+      "sourceMasterSha256": "b8bbd69f5b7b23ef3221524abbd45b1899046fb12c6c175ec9eb17a1a66326c7",
+      "sourceModel": "/media/cb88cea941712b222dde6c17.glb",
+      "sha256": "a0586b0f675442162b0825dbc3b023b1715dc718f683a215be7a29fd93baf4d2",
+      "bytes": 290384,
+      "triangles": 3896,
+      "materials": 5,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 0 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -1.0049999952316284,
+        0.8899431824684143
+      ],
+      "gripAnchor": [
+        0.86,
+        -0.1,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "wedge/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "wedge/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "wedge/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "wedge/three-quarter.webp"
+        }
+      ],
+      "thumb": "wedge/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-beastsbane",
+      "model": "nft-beastsbane/lod0.glb",
+      "master": "nft-beastsbane/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-beastsbane\\nft-beastsbane-refined-v5.blend",
+      "sourceMasterSha256": "ac3f613e7ed49c410fd1888c935a555c00703be0fbc56d35f8697bf8098c62b7",
+      "sourceModel": "/media/a44450eaa934cdfbee994f6b.glb",
+      "sha256": "6f666c99d9180c8f719caf35c0fe680e07905ff4c0b4b819ea158b12a2e4776f",
+      "bytes": 391964,
+      "triangles": 6208,
+      "materials": 5,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 10 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.6584269404411316,
+        0.6046676635742188
+      ],
+      "gripAnchor": [
+        0.42,
+        0.035,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-beastsbane/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-beastsbane/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-beastsbane/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-beastsbane/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-beastsbane/top.webp"
+        }
+      ],
+      "thumb": "nft-beastsbane/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-bottle-juice",
+      "model": "nft-bottle-juice/lod0.glb",
+      "master": "nft-bottle-juice/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-bottle-juice\\nft-bottle-juice-refined-v5.blend",
+      "sourceMasterSha256": "486bb79b4415dad32d4f32c6fc2f8fd7759fb834fc5c95dd0c48ac3e18cf2cde",
+      "sourceModel": "/media/1b434dab3e20f1746edc7079.glb",
+      "sha256": "63c69b00b3a6e46e2dfad66dd0c074cd232b70645d6004022daeadf0cc12b6c8",
+      "bytes": 201076,
+      "triangles": 5868,
+      "materials": 7,
+      "notes": "Added the source raised circular reservoir badges and recessed status centers while preserving the lobed bottle and cap. Refined 2 cast/plate edge transitions and material separation.",
+      "fitAxis": "y",
+      "longitudinalBounds": [
+        -0.17055998742580414,
+        0.16524000465869904
+      ],
+      "gripAnchor": [
+        0,
+        0.03,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-bottle-juice/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-bottle-juice/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-bottle-juice/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-bottle-juice/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-bottle-juice/top.webp"
+        }
+      ],
+      "thumb": "nft-bottle-juice/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-coil-gun",
+      "model": "nft-coil-gun/lod0.glb",
+      "master": "nft-coil-gun/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-coil-gun\\nft-coil-gun-refined-v5.blend",
+      "sourceMasterSha256": "e4290b07f638f43375c071d0774d63584ace47a8c52f36c87e3d6bf44ad953c7",
+      "sourceModel": "/media/4daec161299de7ce12b354cb.glb",
+      "sha256": "dc204624f1c01ae6ebc8ae118b04adead4b90a762331e1433fc2a183ee14bebb",
+      "bytes": 406584,
+      "triangles": 8060,
+      "materials": 11,
+      "notes": "Added machined cylindrical seams, seated service-plate screws and sharper cast rim transitions to the long barrel housing. Refined 10 cast/plate edge transitions and material separation.",
+      "fitAxis": "y",
+      "longitudinalBounds": [
+        -0.33983081579208374,
+        0.3840000033378601
+      ],
+      "gripAnchor": [
+        0.09,
+        -0.12,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-coil-gun/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-coil-gun/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-coil-gun/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-coil-gun/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-coil-gun/top.webp"
+        }
+      ],
+      "thumb": "nft-coil-gun/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-dead-beam",
+      "model": "nft-dead-beam/lod0.glb",
+      "master": "nft-dead-beam/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-dead-beam\\nft-dead-beam-refined-v5.blend",
+      "sourceMasterSha256": "ef8e0a6104bbe1b6da0aaa6f1d70d8b3e101ff434d8c58b7edf952efa2d3b8cd",
+      "sourceModel": "/media/5b9000b199ef3c4c7501b4ea.glb",
+      "sha256": "748999a576e51cb0aeddf5244e9566b69d5aa10edee58781c4d5ade012843119",
+      "bytes": 181516,
+      "triangles": 3200,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 3 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "y",
+      "longitudinalBounds": [
+        -0.19900000095367432,
+        0.5850000381469727
+      ],
+      "gripAnchor": [
+        0.09,
+        -0.05,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-dead-beam/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-dead-beam/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-dead-beam/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-dead-beam/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-dead-beam/top.webp"
+        }
+      ],
+      "thumb": "nft-dead-beam/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-detector",
+      "model": "nft-detector/lod0.glb",
+      "master": "nft-detector/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-detector\\nft-detector-refined-v5.blend",
+      "sourceMasterSha256": "57a64d8de04e53ed1b7434a6dfdd1494b1bd99599eac771bec27256395fdbad0",
+      "sourceModel": "/media/7936dd55ce3aeb47b6fb3c8a.glb",
+      "sha256": "d4d46dce9583a0fe3c08d22bc3765d47ed3cc74621197f72d284dcc37b8d8783",
+      "bytes": 679164,
+      "triangles": 9692,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 21 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.3400000035762787,
+        0.4046667218208313
+      ],
+      "gripAnchor": [
+        0.26,
+        -0.12,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-detector/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-detector/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-detector/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-detector/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-detector/top.webp"
+        }
+      ],
+      "thumb": "nft-detector/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-gilded-seam-ripper",
+      "model": "nft-gilded-seam-ripper/lod0.glb",
+      "master": "nft-gilded-seam-ripper/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-gilded-seam-ripper\\nft-gilded-seam-ripper-refined-v5.blend",
+      "sourceMasterSha256": "840e7589683109dd7f0035924579162ee2c766ad30d595f7b0f31d4c0291be0d",
+      "sourceModel": "/media/e300c8c7e82d073d0b7b8fc9.glb",
+      "sha256": "eb875bd2dddc9e0b0036c86ce30c750f23313ce78e2e62fb8ed3a31ecbe6be60",
+      "bytes": 495072,
+      "triangles": 9720,
+      "materials": 4,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 19 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.9203268885612488,
+        0.8985000252723694
+      ],
+      "gripAnchor": [
+        0.48,
+        0,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-gilded-seam-ripper/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-gilded-seam-ripper/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-gilded-seam-ripper/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-gilded-seam-ripper/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-gilded-seam-ripper/top.webp"
+        }
+      ],
+      "thumb": "nft-gilded-seam-ripper/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-grand-entrance",
+      "model": "nft-grand-entrance/lod0.glb",
+      "master": "nft-grand-entrance/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-grand-entrance\\nft-grand-entrance-refined-v5.blend",
+      "sourceMasterSha256": "b9c545cda4a439cb7f36d597f1aa95c12c4aa67e3e0460946e7408cc42c9aef5",
+      "sourceModel": "/media/b495bd2918835641af16002a.glb",
+      "sha256": "21654439d907b7a009df7e07369db17a6d32287c39b775bd9a3b274e4b558306",
+      "bytes": 367576,
+      "triangles": 6860,
+      "materials": 8,
+      "notes": "Added machined cylindrical seams, seated service-plate screws and sharper cast rim transitions to the long barrel housing. Refined 8 cast/plate edge transitions and material separation.",
+      "fitAxis": "y",
+      "longitudinalBounds": [
+        -0.24250000715255737,
+        0.38099998235702515
+      ],
+      "gripAnchor": [
+        0,
+        -0.1,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-grand-entrance/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-grand-entrance/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-grand-entrance/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-grand-entrance/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-grand-entrance/top.webp"
+        }
+      ],
+      "thumb": "nft-grand-entrance/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-hair-trigger",
+      "model": "nft-hair-trigger/lod0.glb",
+      "master": "nft-hair-trigger/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-hair-trigger\\nft-hair-trigger-refined-v5.blend",
+      "sourceMasterSha256": "2aca78d612873e99a1e80591e0a0b64fd732168f99f678315dbf93c3eedb961b",
+      "sourceModel": "/media/8b47be703b590721179eacd2.glb",
+      "sha256": "8f2f2546bfa50be1afa91ed1c7836c3d906e4cb960c5b92da0421359012142d6",
+      "bytes": 147036,
+      "triangles": 2664,
+      "materials": 10,
+      "notes": "Added the original small readout keys and case fasteners around the stepped controller and amber displays. Refined 1 cast/plate edge transitions and material separation.",
+      "fitAxis": "y",
+      "longitudinalBounds": [
+        -0.17399999499320984,
+        0.25
+      ],
+      "gripAnchor": [
+        0,
+        -0.08,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-hair-trigger/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-hair-trigger/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-hair-trigger/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-hair-trigger/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-hair-trigger/top.webp"
+        }
+      ],
+      "thumb": "nft-hair-trigger/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-mystery-bottle",
+      "model": "nft-mystery-bottle/lod0.glb",
+      "master": "nft-mystery-bottle/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-mystery-bottle\\nft-mystery-bottle-refined-v5.blend",
+      "sourceMasterSha256": "7cdce7ec2881f4624f150891385afe1fc9b5ebfac59d554d712f3a85baa3570b",
+      "sourceModel": "/media/8396e598946651b43728500d.glb",
+      "sha256": "99192963dbc050a92b426e29097b7a8b51d5610d37186d034ad7f1e9f22f6869",
+      "bytes": 198716,
+      "triangles": 5868,
+      "materials": 6,
+      "notes": "Added the source raised circular reservoir badges and recessed status centers while preserving the lobed bottle and cap. Refined 2 cast/plate edge transitions and material separation.",
+      "fitAxis": "y",
+      "longitudinalBounds": [
+        -0.17055998742580414,
+        0.16524000465869904
+      ],
+      "gripAnchor": [
+        0,
+        0.03,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-mystery-bottle/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-mystery-bottle/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-mystery-bottle/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-mystery-bottle/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-mystery-bottle/top.webp"
+        }
+      ],
+      "thumb": "nft-mystery-bottle/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-sash-strapper",
+      "model": "nft-sash-strapper/lod0.glb",
+      "master": "nft-sash-strapper/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-sash-strapper\\nft-sash-strapper-refined-v5.blend",
+      "sourceMasterSha256": "a3766fe0c189cbe1fde89d1191f5ca3b6db4ee7056acaa27e89eafc7712ec09b",
+      "sourceModel": "/media/8c0437f2566e05cb0a090d86.glb",
+      "sha256": "84263e4cbfdbb9dd26fa1df729903321c7ef861fcaa47883eebea8e1cca4bd8f",
+      "bytes": 98144,
+      "triangles": 2362,
+      "materials": 6,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 1 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "y",
+      "longitudinalBounds": [
+        -0.16607405245304108,
+        0.4259999990463257
+      ],
+      "gripAnchor": [
+        0.08,
+        -0.08,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-sash-strapper/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-sash-strapper/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-sash-strapper/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-sash-strapper/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-sash-strapper/top.webp"
+        }
+      ],
+      "thumb": "nft-sash-strapper/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-scout",
+      "model": "nft-scout/lod0.glb",
+      "master": "nft-scout/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-scout\\nft-scout-refined-v5.blend",
+      "sourceMasterSha256": "9fe62801e685786e51edce523abca41d3d066a0e8d928cd37dbc0b3e85eaca17",
+      "sourceModel": "/media/967f3645e04a0b4198122c24.glb",
+      "sha256": "40e9cbbac7d10832e378b6b42ac9e646e258573ff4393ce6286a170ebca9ee6f",
+      "bytes": 192672,
+      "triangles": 6048,
+      "materials": 4,
+      "notes": "Added machined inner port rims to the source three-well receiver while retaining the compact barrel, endcap and wraparound guards. Refined 3 cast/plate edge transitions and material separation.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.10899429023265839,
+        0.13355301320552826
+      ],
+      "gripAnchor": [
+        -0.024,
+        0.017,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-scout/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-scout/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-scout/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-scout/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-scout/top.webp"
+        }
+      ],
+      "thumb": "nft-scout/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-stampy",
+      "model": "nft-stampy/lod0.glb",
+      "master": "nft-stampy/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-stampy\\nft-stampy-refined-v5.blend",
+      "sourceMasterSha256": "c3c82c5cc4779a0f428b6f8c34469ac1a434f0f22f66e73ff33445b43dbb6db4",
+      "sourceModel": "/media/df075d5989940762d4e187fc.glb",
+      "sha256": "4d37adadbb0080b43f92817779e25701ae33b890a4796ae26f96383f25a350d9",
+      "bytes": 85384,
+      "triangles": 2560,
+      "materials": 6,
+      "notes": "Replaced the three generic loops with four compact finger apertures and added the source end-plate fasteners while retaining the raised geometric stamp marks. Refined 0 cast/plate edge transitions and material separation.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.07100000232458115,
+        0.07100000232458115
+      ],
+      "gripAnchor": [
+        0,
+        0.05,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-stampy/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-stampy/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-stampy/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-stampy/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-stampy/top.webp"
+        }
+      ],
+      "thumb": "nft-stampy/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-the-amputator",
+      "model": "nft-the-amputator/lod0.glb",
+      "master": "nft-the-amputator/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-the-amputator\\nft-the-amputator-refined-v5.blend",
+      "sourceMasterSha256": "2b51de505f75aff4f0932cc13d66c7a4d12ba9cadfe32d2bc9cd8f1c3e0ff78d",
+      "sourceModel": "/media/614566f5148925167ed26204.glb",
+      "sha256": "de72835d5d80d101e49be8ba3f9ce733aa34607d3ace9e0bba76a2b1548b6ebe",
+      "bytes": 339740,
+      "triangles": 7140,
+      "materials": 9,
+      "notes": "Refined the long service-spine perforations into seated slotted hardware around the irregular blade and clamped motor. Refined 4 cast/plate edge transitions and material separation.",
+      "fitAxis": "y",
+      "longitudinalBounds": [
+        -0.25,
+        0.4599999785423279
+      ],
+      "gripAnchor": [
+        0,
+        -0.18,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-the-amputator/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-the-amputator/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-the-amputator/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-the-amputator/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-the-amputator/top.webp"
+        }
+      ],
+      "thumb": "nft-the-amputator/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-the-claimant",
+      "model": "nft-the-claimant/lod0.glb",
+      "master": "nft-the-claimant/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-the-claimant\\nft-the-claimant-refined-v5.blend",
+      "sourceMasterSha256": "1d13a71191c7e00808d7f2f74f1bacd199433c8d5bbb0d1998e598796e0a87b6",
+      "sourceModel": "/media/b68d8431abd67b63ca5bf9c5.glb",
+      "sha256": "332602583ce7ad6ad899c21e5a3db39f524646c3e61d9740562c587074d7fd82",
+      "bytes": 258880,
+      "triangles": 3958,
+      "materials": 9,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 7 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "y",
+      "longitudinalBounds": [
+        -0.13249999284744263,
+        0.31949999928474426
+      ],
+      "gripAnchor": [
+        0.09,
+        -0.04,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-the-claimant/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-the-claimant/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-the-claimant/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-the-claimant/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-the-claimant/top.webp"
+        }
+      ],
+      "thumb": "nft-the-claimant/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-the-expat",
+      "model": "nft-the-expat/lod0.glb",
+      "master": "nft-the-expat/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-the-expat\\nft-the-expat-refined-v5.blend",
+      "sourceMasterSha256": "58f29df2b7fd2f59656af9f80f48ee037b71faca7a91255c48d5e2476673030a",
+      "sourceModel": "/media/aadb1d312c2b515d51c7a22f.glb",
+      "sha256": "bfff029d9802fd9a8b8498cbde0f032a5097c1d3c7054c59ac262b37f2a59dab",
+      "bytes": 252520,
+      "triangles": 3968,
+      "materials": 7,
+      "notes": "Retained the source-specific silhouette and existing mechanical structures; refined 7 cast/plate edge transitions and source metal contrast so recessed seams, open frames, fittings and wrapping read in the viewer.",
+      "fitAxis": "y",
+      "longitudinalBounds": [
+        -0.13249999284744263,
+        0.31949999928474426
+      ],
+      "gripAnchor": [
+        0.09,
+        -0.04,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-the-expat/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-the-expat/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-the-expat/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-the-expat/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-the-expat/top.webp"
+        }
+      ],
+      "thumb": "nft-the-expat/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-the-holemaker",
+      "model": "nft-the-holemaker/lod0.glb",
+      "master": "nft-the-holemaker/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-the-holemaker\\nft-the-holemaker-refined-v5.blend",
+      "sourceMasterSha256": "ace9cf63271bfb8badd24ef85f317d631fef06b91e032b915858824a66874f25",
+      "sourceModel": "/media/fca46b061b6316f7a13e10ba.glb",
+      "sha256": "653c57572f2ef826d3877e1f7ea644a3c989135bdf4960ea2f983f10722ca0bb",
+      "bytes": 549980,
+      "triangles": 9092,
+      "materials": 9,
+      "notes": "Rebuilt the Holemaker with a flat helical auger, pointed crown, wide double-point shrouds and inset faces, cylindrical motor, raised wrist-bridge diamonds and attached hydraulic elbows, following NFT 1166. Refined 6 cast/plate edge transitions and material separation.",
+      "fitAxis": "y",
+      "longitudinalBounds": [
+        -0.2669999897480011,
+        0.492209255695343
+      ],
+      "gripAnchor": [
+        0,
+        -0.18,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-the-holemaker/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-the-holemaker/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-the-holemaker/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-the-holemaker/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-the-holemaker/top.webp"
+        }
+      ],
+      "thumb": "nft-the-holemaker/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-the-penetrator",
+      "model": "nft-the-penetrator/lod0.glb",
+      "master": "nft-the-penetrator/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-the-penetrator\\nft-the-penetrator-refined-v5.blend",
+      "sourceMasterSha256": "2c8875117227eaefea34b265dadb645d576aaaa62567767a152a0cbe94a5971a",
+      "sourceModel": "/media/eafa33a2bdaf151293df6583.glb",
+      "sha256": "b2d7da2b4135f49ea2e00df931f1c08d587ce12c29f8932c22de1d3884701610",
+      "bytes": 283688,
+      "triangles": 6252,
+      "materials": 3,
+      "notes": "Rebuilt the flat needle bar, two parallel instrument cylinders, rounded perforated shelves, broad offset paddle, knurled side cable gland, continuous curved lead and metal cylindrical hand grip from NFT 878. Refined 7 cast/plate edge transitions and material separation.",
+      "fitAxis": "y",
+      "longitudinalBounds": [
+        -0.13429832458496094,
+        0.4180000126361847
+      ],
+      "gripAnchor": [
+        0.075,
+        -0.052,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-the-penetrator/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-the-penetrator/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-the-penetrator/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-the-penetrator/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-the-penetrator/top.webp"
+        }
+      ],
+      "thumb": "nft-the-penetrator/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-the-purifier",
+      "model": "nft-the-purifier/lod0.glb",
+      "master": "nft-the-purifier/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-the-purifier\\nft-the-purifier-refined-v5.blend",
+      "sourceMasterSha256": "50320c21dfceb25347d52f905c88c298c9834051d317beb0d8f37a7e98da3694",
+      "sourceModel": "/media/fa20741d66d6f630b83f7e61.glb",
+      "sha256": "680c203da558a102b43927068aab997938b65cda20c6d3df85dd10575f398bcc",
+      "bytes": 382952,
+      "triangles": 8736,
+      "materials": 9,
+      "notes": "Defined the three cartridge seals, drilled retaining hardware and terminal lanyard on the open cage and broad rear guard. Refined 4 cast/plate edge transitions and material separation.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.06499999761581421,
+        0.2549999952316284
+      ],
+      "gripAnchor": [
+        0.13,
+        -0.025,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-the-purifier/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-the-purifier/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-the-purifier/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-the-purifier/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-the-purifier/top.webp"
+        }
+      ],
+      "thumb": "nft-the-purifier/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-the-surgeon",
+      "model": "nft-the-surgeon/lod0.glb",
+      "master": "nft-the-surgeon/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-the-surgeon\\nft-the-surgeon-refined-v5.blend",
+      "sourceMasterSha256": "fa17cd887fbbaec977a5e092b175ef111714b156eb3c8c1a45e981f6f86cbd76",
+      "sourceModel": "/media/6a0dc30359efc20fe1932748.glb",
+      "sha256": "58a0eed347de5a6011047412bd7376de7675b68e415d2f39ff97f9d4cddfa02f",
+      "bytes": 301736,
+      "triangles": 5248,
+      "materials": 6,
+      "notes": "Rebuilt the Surgeon as a broad asymmetric cleaver housing with recessed service face, open rear hand frame, orange grip collars, round control, raised channel and individually retained irregular ivory teeth visible in NFT 1084. Refined 3 cast/plate edge transitions and material separation.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.39499998092651367,
+        0.4385605752468109
+      ],
+      "gripAnchor": [
+        0.26,
+        -0.08,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-the-surgeon/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-the-surgeon/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-the-surgeon/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-the-surgeon/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-the-surgeon/top.webp"
+        }
+      ],
+      "thumb": "nft-the-surgeon/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-tone-sceptre",
+      "model": "nft-tone-sceptre/lod0.glb",
+      "master": "nft-tone-sceptre/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-tone-sceptre\\nft-tone-sceptre-refined-v5.blend",
+      "sourceMasterSha256": "1d12eb873b3c0f43b7c3ad05eacce2431b02b57b2c83720704ad71645fc8912b",
+      "sourceModel": "/media/ed3620ec43d2f821e7f56f25.glb",
+      "sha256": "f47dd8b67ddbb61abaadd61f02b697c40e296df4d07dc8cbed1b0e80ebef3913",
+      "bytes": 412528,
+      "triangles": 6948,
+      "materials": 9,
+      "notes": "Added seated end-cap fasteners, inset oscillator controls and dial indices to the existing separated receiver and keyboard structure. Refined 6 cast/plate edge transitions and material separation.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.49639999866485596,
+        0.49639999866485596
+      ],
+      "gripAnchor": [
+        -0.19,
+        -0.18,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-tone-sceptre/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-tone-sceptre/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-tone-sceptre/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-tone-sceptre/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-tone-sceptre/top.webp"
+        }
+      ],
+      "thumb": "nft-tone-sceptre/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-ultrarange-sniper",
+      "model": "nft-ultrarange-sniper/lod0.glb",
+      "master": "nft-ultrarange-sniper/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-ultrarange-sniper\\nft-ultrarange-sniper-refined-v5.blend",
+      "sourceMasterSha256": "8bd4dc1d2a12187e757953588360fd58a0b8c6e4011a7b6bb0ecd3aec5710ed3",
+      "sourceModel": "/media/b5e06c6e1b7f1df047724f5d.glb",
+      "sha256": "b8908f4671ad15c8e2f843f1c76fae1e04582f1bf54205711ccd51f457ba1579",
+      "bytes": 745756,
+      "triangles": 11576,
+      "materials": 7,
+      "notes": "Added seated end-cap fasteners, inset oscillator controls and dial indices to the existing separated receiver and keyboard structure. Refined 21 cast/plate edge transitions and material separation.",
+      "fitAxis": "x",
+      "longitudinalBounds": [
+        -0.7300000190734863,
+        0.699999988079071
+      ],
+      "gripAnchor": [
+        -0.19,
+        -0.18,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-ultrarange-sniper/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-ultrarange-sniper/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-ultrarange-sniper/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-ultrarange-sniper/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-ultrarange-sniper/top.webp"
+        }
+      ],
+      "thumb": "nft-ultrarange-sniper/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-crystal-catcher",
+      "model": "nft-crystal-catcher/lod0.glb",
+      "master": "nft-crystal-catcher/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-crystal-catcher\\nft-crystal-catcher-refined-v5.blend",
+      "sourceMasterSha256": "05e323a48ce07ac66c04b26f7d5a403c262564df1c4f86609752592360e2692b",
+      "sourceModel": "/media/0e51fdecf9873e9f452a7984.glb",
+      "sha256": "d51e5633f726b85691cf8924413e197dd6c7019f18e1f84ba4a4c688f33caef5",
+      "bytes": 415516,
+      "triangles": 7024,
+      "materials": 10,
+      "notes": "Replaced curved claw silhouettes with the source broad pivoted linkage plates, separated flat gripping paddles, exposed piston rods, contact-pad grooves and raised palm diamonds; retained the open hand cage and grip. Refined 4 cast/plate edge transitions and material separation.",
+      "fitAxis": "y",
+      "longitudinalBounds": [
+        -0.2865000069141388,
+        0.24999043345451355
+      ],
+      "gripAnchor": [
+        0,
+        -0.1,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-crystal-catcher/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-crystal-catcher/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-crystal-catcher/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-crystal-catcher/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-crystal-catcher/top.webp"
+        }
+      ],
+      "thumb": "nft-crystal-catcher/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-freight-flinger",
+      "model": "nft-freight-flinger/lod0.glb",
+      "master": "nft-freight-flinger/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-freight-flinger\\nft-freight-flinger-refined-v5.blend",
+      "sourceMasterSha256": "fc06cb0509fe8cc7194ce1763677cc72f19de0fba9614e210755fb933902ff64",
+      "sourceModel": "/media/5776dccd96fe01dc4df07d87.glb",
+      "sha256": "2621628144b8eef8149fde006f882de7128b3b874829793dbe9dc497d2421933",
+      "bytes": 410824,
+      "triangles": 6936,
+      "materials": 9,
+      "notes": "Replaced curved claw silhouettes with the source broad pivoted linkage plates, separated flat gripping paddles, exposed piston rods, contact-pad grooves and raised palm diamonds; retained the open hand cage and grip. Refined 4 cast/plate edge transitions and material separation.",
+      "fitAxis": "y",
+      "longitudinalBounds": [
+        -0.2865000069141388,
+        0.24999043345451355
+      ],
+      "gripAnchor": [
+        0,
+        -0.1,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-freight-flinger/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-freight-flinger/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-freight-flinger/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-freight-flinger/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-freight-flinger/top.webp"
+        }
+      ],
+      "thumb": "nft-freight-flinger/thumb.webp"
+    },
+    {
+      "id": "tools-weapons/nft-gold-plated-grappler",
+      "model": "nft-gold-plated-grappler/lod0.glb",
+      "master": "nft-gold-plated-grappler/model.blend",
+      "sourceMaster": "assets\\nft-expansion\\props-v5\\tools-weapons\\nft-gold-plated-grappler\\nft-gold-plated-grappler-refined-v5.blend",
+      "sourceMasterSha256": "a9e92efd83a98bfccb08117d92e8e2ddf7ef9ac1aafeddcc83bafff820e071e6",
+      "sourceModel": "/media/cdf458f4a53835ec1964d4cc.glb",
+      "sha256": "0cc1d07a6ce5ae5f65c547f382c1e516bfad5a993c2a037706b31a35621cd779",
+      "bytes": 410844,
+      "triangles": 6936,
+      "materials": 9,
+      "notes": "Replaced curved claw silhouettes with the source broad pivoted linkage plates, separated flat gripping paddles, exposed piston rods, contact-pad grooves and raised palm diamonds; retained the open hand cage and grip. Refined 4 cast/plate edge transitions and material separation.",
+      "fitAxis": "y",
+      "longitudinalBounds": [
+        -0.2865000069141388,
+        0.24999043345451355
+      ],
+      "gripAnchor": [
+        0,
+        -0.1,
+        0
+      ],
+      "views": [
+        {
+          "label": "front",
+          "kind": "model-render",
+          "image": "nft-gold-plated-grappler/front.webp"
+        },
+        {
+          "label": "side",
+          "kind": "model-render",
+          "image": "nft-gold-plated-grappler/side.webp"
+        },
+        {
+          "label": "back",
+          "kind": "model-render",
+          "image": "nft-gold-plated-grappler/back.webp"
+        },
+        {
+          "label": "three quarter",
+          "kind": "model-render",
+          "image": "nft-gold-plated-grappler/three-quarter.webp"
+        },
+        {
+          "label": "top",
+          "kind": "model-render",
+          "image": "nft-gold-plated-grappler/top.webp"
+        }
+      ],
+      "thumb": "nft-gold-plated-grappler/thumb.webp"
+    }
+  ]
+}

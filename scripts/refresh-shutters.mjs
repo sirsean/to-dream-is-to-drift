@@ -1,0 +1,35 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {createHash} from 'node:crypto';
+import {shuttersAssets,shuttersId} from './shutters-assets.mjs';
+
+const root=fileURLToPath(new URL('../',import.meta.url));
+const read=name=>JSON.parse(fs.readFileSync(path.join(root,name),'utf8'));
+const write=(name,value)=>fs.writeFileSync(path.join(root,name),JSON.stringify(value));
+const manifest=read('review/import-manifest.json');
+const catalogue=read('public/data/catalogue.json');
+const collection=read('public/data/runtime/collection.json');
+const profiles=read('public/data/runtime/attachment-profiles.json');
+const old=collection.find(i=>i.id===shuttersId);
+const previous=[...old.models,...old.views.map(v=>v.image),old.printable?.url].filter(Boolean);
+const override=shuttersAssets(root,(absolute,reference)=>{
+  const buffer=fs.readFileSync(absolute),sha256=createHash('sha256').update(buffer).digest('hex');
+  const url='/media/'+sha256.slice(0,24)+path.extname(absolute);
+  fs.copyFileSync(absolute,path.join(root,'public',url));
+  manifest.files[url]={sha256,bytes:buffer.length};manifest.sources[reference]=url;
+  return url;
+});
+Object.assign(old,override.item);
+Object.assign(catalogue.items.find(i=>i.id===shuttersId),{views:override.item.views,printable:override.item.printable});
+profiles.profiles[shuttersId]=override.attachment;
+write('public/data/runtime/collection.json',collection);
+write('public/data/runtime/attachment-profiles.json',profiles);
+write('public/data/catalogue.json',catalogue);
+const data=JSON.stringify([catalogue,...fs.readdirSync(path.join(root,'public/data/runtime')).map(name=>read('public/data/runtime/'+name))]);
+for(const url of previous)if(!data.includes(url))delete manifest.files[url];
+manifest.updatedAt=new Date().toISOString();
+write('review/import-manifest.json',manifest);
+write('worker/media-manifest.json',[...new Set([...read('worker/media-manifest.json'),...Object.keys(manifest.files)])]);
+write('worker/download-manifest.json',Object.fromEntries(catalogue.items.filter(i=>i.printable).map(i=>[i.printable.url,i.printable.filename])));
+console.log('Refreshed only the printable Shutters assets and fit profile.');

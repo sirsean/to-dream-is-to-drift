@@ -1,0 +1,8 @@
+.detail-actions { display: flex; align-items: center; justify-content: flex-end; gap: 12px; flex-wrap: wrap; }
+.detail-title .detail-actions .primary-button { margin-top: 0; }
+.printable-download { min-height: 44px; white-space: nowrap; }
+.printable-download > span { font-size: .85em; opacity: .7; }
+@media (max-width: 700px) {
+  .detail-actions { justify-content: flex-start; margin-top: 18px; gap: 10px; }
+  .printable-download { font-size: 9px; }
+}

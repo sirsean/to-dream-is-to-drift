@@ -1,0 +1,169 @@
+{
+  "source": "printing/shutters/shutters-wearable-v03-replacement-eyes.blend",
+  "sourceSha256": "acc61678c17846262fc8ce56d41b156bc0587c2c759b2c9f6788cbaba1c3a21d",
+  "model": "shutters-printable-v03-lod0.glb",
+  "sha256": "581928552b140d0deb5c261ce957469dced79809747430f8f237ce341cfb2c75",
+  "bytes": 3564488,
+  "triangles": 153884,
+  "materials": 4,
+  "collections": [
+    "01_WEARABLE_ASSEMBLY",
+    "10_REPLACEMENT_GLUE_EYES"
+  ],
+  "objects": [
+    "02_Lower_shell_BLACK",
+    "01_Upper_shell_BLACK",
+    "03_Rear_alignment_key_-1_BLACK",
+    "03_Rear_alignment_key_+1_BLACK",
+    "10_Eye_panel_shadow_-1_BLACK",
+    "11_Curved_eye_plate_-1_GREY",
+    "12_Keyed_eye_rim_-1_WHITE",
+    "13_Eye_rim_recess_-1_BLACK",
+    "15_Brow_bar_socket_-1_BLACK",
+    "16_Brow_status_-1_RED",
+    "17_Brow_contact_-1_-14.2_WHITE",
+    "17_Brow_contact_-1_+14.2_WHITE",
+    "10_Eye_panel_shadow_+1_BLACK",
+    "11_Curved_eye_plate_+1_GREY",
+    "12_Keyed_eye_rim_+1_WHITE",
+    "13_Eye_rim_recess_+1_BLACK",
+    "15_Brow_bar_socket_+1_BLACK",
+    "16_Brow_status_+1_RED",
+    "17_Brow_contact_+1_-14.2_WHITE",
+    "17_Brow_contact_+1_+14.2_WHITE",
+    "20_Lower_panel_shadow_-1_BLACK",
+    "21_Sculpted_lower_cheek_-1_GREY",
+    "20_Lower_panel_shadow_+1_BLACK",
+    "22_Central_mouth_bridge_GREY",
+    "23_Bridge_slot_-3_BLACK",
+    "23_Bridge_slot_+3_BLACK",
+    "24_Annular_mouth_housing_GREY",
+    "25_Mouth_recess_BLACK",
+    "26_Mouth_step_WHITE",
+    "27_Removable_mouth_grille_BLACK",
+    "30_Handle_mount_GREY",
+    "31_Chin_control_face_BLACK",
+    "32_Chin_control_rib_-3.0_WHITE",
+    "32_Chin_control_rib_-1.5_WHITE",
+    "32_Chin_control_rib_+0.0_WHITE",
+    "32_Chin_control_rib_+1.5_WHITE",
+    "32_Chin_control_rib_+3.0_WHITE",
+    "33_Chin_control_RED",
+    "34_Grip_rail_-1_BLACK",
+    "34_Grip_rail_+1_BLACK",
+    "35_Handle_endcap_BLACK",
+    "40_Forehead_scar_A_1",
+    "40_Forehead_scar_A_2",
+    "40_Forehead_scar_A_3",
+    "41_Forehead_scar_B_1",
+    "41_Forehead_scar_B_2",
+    "42_Bridge_scar_A_1",
+    "42_Bridge_scar_A_2",
+    "43_Bridge_scar_B_1",
+    "43_Bridge_scar_B_2",
+    "44_Source_paint_chip_1_WHITE",
+    "44_Source_paint_chip_2_WHITE",
+    "44_Source_paint_chip_3_WHITE",
+    "44_Source_paint_chip_4_WHITE",
+    "44_Source_paint_chip_5_WHITE",
+    "45_Fastener_1_WHITE",
+    "45_Fastener_2_WHITE",
+    "45_Fastener_3_WHITE",
+    "45_Fastener_4_WHITE",
+    "45_Fastener_5_WHITE",
+    "45_Fastener_6_WHITE",
+    "21_Sculpted_lower_cheek_+1_GREY",
+    "Replacement_LEFT_glue_shutter_BLACK",
+    "Replacement_RIGHT_glue_shutter_BLACK"
+  ],
+  "bounds": {
+    "min": [
+      -0.0933770015835762,
+      -0.1835000067949295,
+      -0.0018159877508878708
+    ],
+    "max": [
+      0.0933770015835762,
+      0.09538400173187256,
+      0.06448951363563538
+    ]
+  },
+  "geometry": "Assembled printable v03 design; dense cosmetic panel reduced within 0.05 mm sampled surface tolerance. Printable files unchanged.",
+  "webSurfaceReduction": [
+    {
+      "object": "21_Sculpted_lower_cheek_+1_GREY",
+      "trianglesBefore": 514968,
+      "trianglesAfter": 15448,
+      "sampledBidirectionalMaxDistanceMm": 0.02765139751136303,
+      "toleranceMm": 0.05
+    }
+  ],
+  "attachment": {
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "position": [
+      0,
+      1.69,
+      0.06
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "anchor": [
+      0,
+      0,
+      0
+    ],
+    "anchorTarget": [
+      0,
+      1.69,
+      0.06
+    ],
+    "bounds": {
+      "min": [
+        -0.0933770015835762,
+        -0.1835000067949295,
+        -0.0018159877508878708
+      ],
+      "max": [
+        0.0933770015835762,
+        0.09538400173187256,
+        0.06448951363563538
+      ]
+    },
+    "slot": "helmet",
+    "compoundHeadwear": false
+  },
+  "views": [
+    {
+      "label": "front",
+      "image": "front.webp",
+      "kind": "model-render"
+    },
+    {
+      "label": "side",
+      "image": "side.webp",
+      "kind": "model-render"
+    },
+    {
+      "label": "back",
+      "image": "back.webp",
+      "kind": "model-render"
+    },
+    {
+      "label": "three quarter",
+      "image": "three-quarter.webp",
+      "kind": "model-render"
+    }
+  ]
+}

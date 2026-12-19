@@ -1,0 +1,4 @@
+# Copy to .dev.vars for local Worker development.
+# Deploy secrets using: npx wrangler secret put OPENSEA_API_KEY
+OPENSEA_API_KEY=
+ETHEREUM_RPC_URL=

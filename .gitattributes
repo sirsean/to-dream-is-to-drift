@@ -1,0 +1,10 @@
+# Preserve the bytes used for source and asset hash checks across platforms.
+* text=auto eol=lf
+*.bin binary
+*.blend binary
+*.glb binary
+*.mp3 binary
+*.otf binary
+*.png binary
+*.webp binary
+*.zip binary

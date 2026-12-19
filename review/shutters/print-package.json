@@ -1,0 +1,85 @@
+{
+  "revision": "v03",
+  "output": "sources/shutters/shutters-printable-v03-3mf.zip",
+  "projects": [
+    {
+      "path": "mask/01-upper-shell-AD5X.3mf",
+      "source": "printing/shutters/black-field-v02/AD5X-projects/01-upper-shell-AD5X.3mf",
+      "bytes": 1085163,
+      "sha256": "9b0f5797734b6385fefaacbca3d42a958afe80c2dad034d6c2333aee24e28161"
+    },
+    {
+      "path": "mask/02-lower-shell-AD5X.3mf",
+      "source": "printing/shutters/black-field-v02/AD5X-projects/02-lower-shell-AD5X.3mf",
+      "bytes": 1662539,
+      "sha256": "a2d9910f84db6f0776d67bb945b5e1b498f02e6e9f06cef8baab5b76646fdf00"
+    },
+    {
+      "path": "mask/03-handle-AD5X.3mf",
+      "source": "printing/shutters/black-field-v02/AD5X-projects/03-handle-AD5X.3mf",
+      "bytes": 148074,
+      "sha256": "7f42447428afb482e8d4e0581b358cbf2bef6d800d355205019efb68cf0cc3d2"
+    },
+    {
+      "path": "mask/06-mouth-grille-AD5X.3mf",
+      "source": "printing/shutters/black-field-v02/AD5X-projects/06-mouth-grille-AD5X.3mf",
+      "bytes": 93687,
+      "sha256": "16477709a07dcd27fbfb1af70d439afb23a2383244b9f37fb6f9403520ae9786"
+    },
+    {
+      "path": "mask/07-alignment-key-1-AD5X.3mf",
+      "source": "printing/shutters/black-field-v02/AD5X-projects/07-alignment-key-1-AD5X.3mf",
+      "bytes": 37146,
+      "sha256": "a251b41c968491f56d34b5b95b5b81ef0eee100eb1fb823d3915a813afd2432e"
+    },
+    {
+      "path": "mask/08-alignment-key-2-AD5X.3mf",
+      "source": "printing/shutters/black-field-v02/AD5X-projects/08-alignment-key-2-AD5X.3mf",
+      "bytes": 37394,
+      "sha256": "66ab3ed2c782111a1c389d8b2db83c52757f5440944d1786bf950c065171e9c3"
+    },
+    {
+      "path": "options-and-fit-tests/09-open-shutters-option-AD5X.3mf",
+      "source": "printing/shutters/black-field-v02/AD5X-projects/09-open-shutters-option-AD5X.3mf",
+      "bytes": 866781,
+      "sha256": "51b0cfb3d61022fe40efee561379f8d0da2e34bd3965aa4d20c702f608af0e34"
+    },
+    {
+      "path": "options-and-fit-tests/10-open-fit-frame-AD5X.3mf",
+      "source": "printing/shutters/black-field-v02/AD5X-projects/10-open-fit-frame-AD5X.3mf",
+      "bytes": 1961268,
+      "sha256": "bfb5ecd5eb588e1624b78cb414c2224acff1e4db18e9b9c2ae28f40efd0acc28"
+    },
+    {
+      "path": "options-and-fit-tests/12-pin-clearance-test-AD5X.3mf",
+      "source": "printing/shutters/black-field-v02/AD5X-projects/12-pin-clearance-test-AD5X.3mf",
+      "bytes": 30407,
+      "sha256": "615c8f8a84f88ade339c77df97e4133e32237d7bdc462d436858f81e77484fae"
+    },
+    {
+      "path": "replacement-eyes/LEFT_only_support-free-eye_AD5X.3mf",
+      "source": "printing/shutters/replacement-eyes-v03/LEFT_only_support-free-eye_AD5X.3mf",
+      "bytes": 155681,
+      "sha256": "822d00de8fc38edf7a49ecbc75729e74cc695f7d09d4e2ff0bd04beddf01674d"
+    },
+    {
+      "path": "replacement-eyes/PRINT_FIRST_PAIR_support-free-eyes_AD5X.3mf",
+      "source": "printing/shutters/replacement-eyes-v03/PRINT_FIRST_PAIR_support-free-eyes_AD5X.3mf",
+      "bytes": 303332,
+      "sha256": "b76a568a1e75f17fc18009527f6ca06f81bd563d8b32a83732b80de8c21959ca"
+    },
+    {
+      "path": "replacement-eyes/RIGHT_only_support-free-eye_AD5X.3mf",
+      "source": "printing/shutters/replacement-eyes-v03/RIGHT_only_support-free-eye_AD5X.3mf",
+      "bytes": 157264,
+      "sha256": "518d813d6c3a7063ac1f76f0f74a4d0e62a1f8b97573b8e3e9ec4f1fd223c80d"
+    }
+  ],
+  "bytes": 6544882,
+  "sha256": "8e5157d67a9a36422288e6a3422aefdff2529db004a8a993fdb33c921a63c328",
+  "excludedSupersededProjects": [
+    "04-eye-shutter-1-AD5X.3mf",
+    "05-eye-shutter-2-AD5X.3mf",
+    "11-dense-visibility-frame-AD5X.3mf"
+  ]
+}

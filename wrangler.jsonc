@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "to-dream-is-to-drift",
+  "account_id": "f400e5cfc5e8cd621a3c3f9264a92bc4",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-10-24",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*", "/media/*"]
+  },
+  "routes": [{ "pattern": "to-dream-is-to-drift.sirsean.me", "custom_domain": true }],
+  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "to-dream-is-to-drift" }],
+  "vars": { "SITE_ORIGIN": "https://to-dream-is-to-drift.sirsean.me" },
+  "triggers": { "crons": ["*/15 * * * *"] },
+  "observability": { "enabled": true }
+}
